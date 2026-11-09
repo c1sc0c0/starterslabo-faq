@@ -78,3 +78,18 @@ Clone into the skills folder:
 git clone https://github.com/c1sc0c0/starterslabo-faq.git ~/.cursor/skills/starterslabo-faq
 git clone https://github.com/c1sc0c0/starterslabo-faq.git ~/.claude/skills/starterslabo-faq
 ```
+
+## Related skills
+
+Index of all unofficial LABO skills: [starterslabo-skills](https://github.com/c1sc0c0/starterslabo-skills).
+
+| Skill | Job |
+|-------|-----|
+| [starterslabo-eval](https://github.com/c1sc0c0/starterslabo-eval) | Monthly evaluatiefiche Excel |
+| [starterslabo-km](https://github.com/c1sc0c0/starterslabo-km) | Kilometervergoeding Excel |
+| [starterslabo-costs](https://github.com/c1sc0c0/starterslabo-costs) | Onkostennota (Playwright) |
+| [starterslabo-expenses](https://github.com/c1sc0c0/starterslabo-expenses) | Aankoopfactuur SL |
+| [starterlabo-invoices](https://github.com/c1sc0c0/starterlabo-invoices) | Verkoopfactuur |
+| [starterslabo-export](https://github.com/c1sc0c0/starterslabo-export) | Rapport → CSV |
+| [starterslabo-beancount](https://github.com/c1sc0c0/starterslabo-beancount) | CSV → ledger |
+| [starterslabo-shopify](https://github.com/c1sc0c0/starterslabo-shopify) | Shopify dagontvangsten |
