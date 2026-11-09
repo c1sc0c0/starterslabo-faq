@@ -66,6 +66,10 @@ Never commit `.env`, `starterslabo-faq-corpus/`, or FAQ PDFs.
 
 Portal FAQ content belongs to Starterslabo. Keep the crawl on your machine for personal use; do not republish the handleidingen.
 
+## Related
+
+Index: [starterslabo-skills](https://github.com/c1sc0c0/starterslabo-skills) (includes [starterslabo-km](https://github.com/c1sc0c0/starterslabo-km) and [starterslabo-costs](https://github.com/c1sc0c0/starterslabo-costs)).
+
 ## License
 
 MIT for this skill’s code and instructions. Starterslabo’s website, portal, and documents remain theirs.
